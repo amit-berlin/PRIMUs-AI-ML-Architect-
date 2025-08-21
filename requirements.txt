@@ -1,0 +1,6 @@
+streamlit
+langchain==0.0.350
+faiss-cpu
+sentence-transformers
+huggingface-hub
+pypdf
